@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://twadigitalsolutions.site/sitemap.xml
